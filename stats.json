@@ -1,0 +1,11 @@
+{
+  "version": "v1.2.0",
+  "total": 78,
+  "counts": {
+    "win-setup": 15,
+    "win-portable": 18,
+    "linux-appimage": 37,
+    "linux-deb": 8
+  },
+  "updated": "2026-12-26T21:58:53.732Z"
+}
